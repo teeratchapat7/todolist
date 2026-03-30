@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@angular/material/prebuilt-themes/cyan-orange.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+  background: #050608;
+}
+
+.todo-dialog-panel .mat-mdc-dialog-surface {
+  background: #06080d;
+  border: 1px solid #1b2230;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
